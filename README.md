@@ -4,6 +4,7 @@ This project is based on [clap-sys](https://github.com/micahrj/clap-sys). It was
 I created this for a personal project to enable no_std support.
 
 ⚠️ This project is experimental and not intended for production use.
+I won’t be reviewing pull requests or issues. Please do not submit them.
 
 
 ## License

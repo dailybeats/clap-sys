@@ -1,0 +1,43 @@
+/target/
+**/*.rs.bk
+
+# === Build Artifacts ===
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+
+# === Logs / Temporary Files ===
+*.log
+*.tmp
+
+# === IDE / Editor Files ===
+# VS Code
+.vscode/
+# JetBrains (CLion, IntelliJ)
+.idea/
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+# Zed
+.zed/
+
+# === OS / Misc ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Optional: Ignore local environment / toolchain files ===
+# rustup override files
+rust-toolchain.toml
+# Cargo local configs
+.cargo/config.toml
+
+# === Optional: if using wasm ===
+pkg/
+wasm-pack.log
+
+/target
+Cargo.lock
